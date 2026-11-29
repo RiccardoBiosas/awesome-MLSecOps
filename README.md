@@ -260,6 +260,7 @@ These foundational resources explain how adversaries attack AI systems and how d
 - [Microsoft AI Red Team](https://learn.microsoft.com/en-us/security/ai-red-team/)
 - [AI Risk Assessment for ML Engineers](https://learn.microsoft.com/en-us/security/ai-red-team/ai-risk-assessment)
 - [Microsoft - Generative AI Security for Beginners](https://github.com/microsoft/generative-ai-for-beginners/blob/main/13-securing-ai-applications/README.md)
+- [ExplainTheHack AI Security Foundations](https://explainthehack.com/tracks/ai-security-foundations) - Free five-lesson track on how LLM applications build prompts, how agents call tools, RAG and embeddings, and MCP/A2A, ending with indirect prompt injection.
 
 ### AI Security Study Map
 
