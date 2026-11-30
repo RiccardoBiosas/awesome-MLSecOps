@@ -81,6 +81,7 @@ Adversarial machine learning testing tools evaluate model robustness against eva
 |------|-------------|
 | [Adversarial Robustness Toolbox](https://github.com/IBM/adversarial-robustness-toolbox) | Library of defense methods for ML models against adversarial attacks |
 | [Foolbox](https://github.com/bethgelab/foolbox) | Python toolbox for creating and evaluating adversarial attacks and defenses |
+| [steerscan](https://github.com/trevor050/steerscan) | Python detector that scores images for adversarial optimization before a vision-language model reads them, using a CPU pixel check on the image bytes and an optional activation probe for open-weight models |
 
 ### Embodied AI and Robotics ML Security
 
