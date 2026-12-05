@@ -394,6 +394,7 @@ These research repositories provide implementations, experiments, benchmarks, at
 | <a id="promptbench"></a>[promptbench](https://github.com/microsoft/promptbench) | Prompt robustness benchmarking | Benchmarking framework for evaluating prompt robustness and reliability. |
 | <a id="rome"></a>[rome](https://github.com/kmeng01/rome) | Model editing and reliability | Implements factual model-editing methods used in reliability and safety research. |
 | <a id="llmprivacy"></a>[llmprivacy](https://github.com/eth-sri/llmprivacy) | LLM privacy attacks | Research on privacy leakage and protection in large language models. |
+| <a id="tea"></a>[TEA](https://github.com/mdppml/TEA) | Adversarial evasion attacks | Official code for a targeted hard-label (decision-based) evasion attack on image classifiers that uses the target image's edge information, published at IEEE SaTML 2026. |
 
 ## Community Resources
 
