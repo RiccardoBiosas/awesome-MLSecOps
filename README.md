@@ -99,6 +99,8 @@ LLM security and red-teaming tools test prompts, model behavior, application con
 | Tool | Description |
 |------|-------------|
 | [Garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanner |
+- [Astera MCP Guard](https://github.com/Astera-Labs/astera-mcp-guard) - Ultra-compact (10-82 MB, Apache-2.0) zero-PyTorch CPU ONNX prompt-injection & MCP tool-poisoning guards with FastMCP middleware and 6-file Enterprise Compliance Bundles.
+- [Astera PII Redactor EU](https://github.com/Astera-Labs/astera-pii-redactor-eu) - 10-82 MB Apache-2.0 zero-PyTorch CPU multilingual PII & secrets redactors (29 entities, GDPR/HIPAA/PCI-DSS, 0.00% Python code FPR, 5-min localization).
 | [Promptfoo Scanner](https://github.com/promptfoo/promptfoo) | An open-source LLM red teaming tool |
 | [API Relay Audit](https://github.com/toby-bridges/api-relay-audit) | Local CLI probing third-party LLM relays for prompt-injection signals, package-command changes, error leakage, and SSE anomalies. |
 
