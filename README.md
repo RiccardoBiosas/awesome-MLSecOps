@@ -410,6 +410,7 @@ MLSecOps communities and security frameworks connect practitioners with threat k
 - [OWASP LLMSVS](https://owasp.org/www-project-llm-verification-standard/)
 - [OWASP Periodic Table of AI Security](https://owaspai.org/goto/periodictable/)
 - [LLM Threat Coverage Matrix](https://llmthreat.com/coverage-matrix) - Dataset scoring LLM-security vendors against the OWASP LLM Top 10 and MITRE ATLAS.
+- [AI Defense Stack](https://aidefensestack.com/) - Directory of 131 AI security tools with sourced, dated facts, OWASP LLM Top 10 mapping and a published scoring rubric.
 - [OWASP SLACK](https://owasp.org/slack/invite)
 - [Awesome LLM Security](https://github.com/corca-ai/awesome-llm-security)
 - [Hackstery](https://hackstery.com/)
