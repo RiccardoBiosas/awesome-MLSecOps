@@ -240,6 +240,7 @@ Data privacy and anonymization tools help reduce exposure of personal or sensiti
 | [Tool for DATA anonymization](https://github.com/PacktPublishing/Adversarial-AI---Attacks-Mitigations-and-Defense-Strategies/blob/main/ch10/notebooks/Data%20Anonymization.ipynb)| Data anonymization|
 | [BMW Anonymization API](https://github.com/BMW-InnovationLab/BMW-Anonymization-API) | This repository allows you to anonymize sensitive information in images/videos. The solution is fully compatible with the DL-based training/inference solutions that we already published/will publish for Object Detection and Semantic Segmentation |
 | [DeepPrivacy2](https://github.com/hukkelas/deep_privacy2)| A Toolbox for Realistic Image Anonymization |
+| [au-health-ndis-ai-privacy](https://github.com/jeremy665/au-health-ndis-ai-privacy) | Zero-dependency MIT Node.js CLI and ES module for deterministic pre-inference PII redaction of Australian Medicare (Mod-10 validated), 16-digit IHI, and 9-digit NDIS identifiers across ML datasets and LLM prompts, plus Privacy Act 1988 and TGA SaMD guardrails |
 
 ## ML Code Security
 
