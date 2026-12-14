@@ -225,6 +225,7 @@ Commercial MLSecOps and AI security tools support model protection, application 
 | [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) | AI control plane for managing agent access to MCPs, Skills, and Assistants with role-scoped permissions, policy enforcement, threat detection, and event logging |
 | [Trent AI](https://trent.ai) | Agentic AI security platform that continuously assesses AI agents, MCP servers, LLM and AI-native applications, and code shipped with AI coding tools, traces attack chains, and verifies proposed fixes landed |
 | [Harden Agentic Integrity Foundation (AIF)](https://harden.run) | Commercial runtime control for AI coding agents that runs on the developer machine at the agent's pre-execution hook and checks each command, file edit and push against the session's intent before it executes, with decisions made locally |
+| [Webin LLM Guardrail Firewall](https://webinstudio-plugins.github.io/webin-studio-products/guardrail.html) | Deterministic edge guardrail API and live playground combining prompt-injection detection, invisible Unicode Tag (U+E0000) decoding, secret and PII redaction, SSRF URL checks, and SQL safety linting in a single pass with zero-signup preview endpoints |
 
 
 <a id="data"></a>
