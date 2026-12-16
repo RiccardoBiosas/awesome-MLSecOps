@@ -419,6 +419,8 @@ MLSecOps communities and security frameworks connect practitioners with threat k
 - [AIRSK](https://airisk.io)
 - [AI Vulnerability Database](https://avidml.org/)
 - [Incident AI Database](https://incidentdatabase.ai/)
+- [Agent Postmortems](https://github.com/swarmproof/agent-postmortems) - Structured public database of 181 sourced AI-agent failures (102 realized incidents and 79 demonstrated hazards) with ordered causal chains, derived OWASP/MITRE ATLAS mappings, and machine-readable JSON exports (Apache-2.0 / CC-BY-4.0).
+- [Awesome Agent Reliability](https://github.com/swarmproof/awesome-agent-reliability) - Curated map of AI agent reliability and security engineering covering prompt-injection defenses, execution sandboxes, eval harnesses, incident registries, and open standards (CC0-1.0).
 - [Defcon AI Village CTF](https://www.kaggle.com/competitions/ai-village-ctf/overview)
 - [Awesome AI Security](https://github.com/ottosulin/awesome-ai-security)
 - [MLSecOps Reference Repository](https://github.com/disesdi/mlsecops_references)
