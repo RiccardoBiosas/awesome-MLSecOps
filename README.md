@@ -72,6 +72,7 @@ Model and artifact security tools detect unsafe serialization, malicious payload
 |------|-------------|
 | [ModelScan](https://github.com/protectai/modelscan) | Protection Against ML Model Serialization Attacks |
 | [Safetensors](https://github.com/huggingface/safetensors) | Tensor storage format designed to avoid executable deserialization; it does not establish model provenance or behavioral safety |
+| [WeightLock Go](https://github.com/redpeak-software/weightlock-go) | Pure-Go static scanner for detecting unsafe PyTorch pickle bytecode, malformed safetensors/GGUF headers, and template injection in ML model artifacts without executing Python. |
 
 ### Adversarial Machine Learning Testing
 
