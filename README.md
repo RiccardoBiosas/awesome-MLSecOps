@@ -115,6 +115,7 @@ AI agent security tools assess memory, tools, permissions, workflows, and runtim
 | [Bifrost](https://github.com/maximhq/bifrost) | Go-native AI gateway that enforces guardrails, rate limits, and fine-grained access controls across LLM and MCP traffic. |
 | [Humanbound](https://github.com/humanbound/humanbound) | Open-source CLI that sends LLM-generated adversarial attacks to an agent's HTTP endpoint and scores results against OWASP LLM Top 10, OWASP Agentic Top 10, NIST, and EU AI Act mappings |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Apache-2.0 CLI that records an agent's model-provider exchange at the wire level for post-incident analysis, then replays the recorded run offline so a captured prompt injection becomes a repeatable test case against a candidate guardrail |
+| [Submilli](https://github.com/submilli/submilli-runtime) | Apache-2.0 runtime for code-mode agents that runs each agent-written program in a separate WebAssembly instance inside the server process, with memory, stack and fuel limits, no raw network connection, a per-program filesystem, and default-deny permissions on operations and argument values (pre-1.0). |
 
 ### Rogue Agents and Autonomous Agent Security
 
