@@ -112,7 +112,6 @@ AI agent security tools assess memory, tools, permissions, workflows, and runtim
 | [Agent-Wiz](https://github.com/Repello-AI/Agent-Wiz) | Python CLI by Repello AI for extracting agentic workflows from LangChain/LangGraph/CrewAI/AutoGen and running automated threat modeling |
 | [HOL Guard](https://github.com/hashgraph-online/hol-guard) | Open-source local-first runtime security layer for AI agents that evaluates supported tool actions and local artifacts for prompt injection, secret exposure, unsafe commands, package risks, and MCP threats |
 | [Prismor](https://github.com/PrismorSec/prismor) | Self-hosted runtime control plane that screens AI coding-agent tool calls against a signed policy before execution, blocking or routing to human approval secret exfiltration, prompt-injection-driven actions, and destructive commands across Claude Code, Codex, and MCP servers |
-| [Beacon Firewall](https://github.com/Beaconfirewall/beacon) | Offline AI firewall for AI agents and MCP tools in pure Rust, about 0.26 ms per check, 100% local, free to use. Caught 74/80 AgentDojo attacks (92.5%) on public benchmarks. |
 | [Bifrost](https://github.com/maximhq/bifrost) | Go-native AI gateway that enforces guardrails, rate limits, and fine-grained access controls across LLM and MCP traffic. |
 | [Humanbound](https://github.com/humanbound/humanbound) | Open-source CLI that sends LLM-generated adversarial attacks to an agent's HTTP endpoint and scores results against OWASP LLM Top 10, OWASP Agentic Top 10, NIST, and EU AI Act mappings |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Apache-2.0 CLI that records an agent's model-provider exchange at the wire level for post-incident analysis, then replays the recorded run offline so a captured prompt injection becomes a repeatable test case against a candidate guardrail |
@@ -226,6 +225,7 @@ Commercial MLSecOps and AI security tools support model protection, application 
 | [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) | AI control plane for managing agent access to MCPs, Skills, and Assistants with role-scoped permissions, policy enforcement, threat detection, and event logging |
 | [Trent AI](https://trent.ai) | Agentic AI security platform that continuously assesses AI agents, MCP servers, LLM and AI-native applications, and code shipped with AI coding tools, traces attack chains, and verifies proposed fixes landed |
 | [Harden Agentic Integrity Foundation (AIF)](https://harden.run) | Commercial runtime control for AI coding agents that runs on the developer machine at the agent's pre-execution hook and checks each command, file edit and push against the session's intent before it executes, with decisions made locally |
+| [Beacon Firewall](https://beaconfirewall.com) | Offline prompt-injection firewall for AI agents that checks tool outputs, emails, documents and MCP tool descriptions before the agent acts, about 0.26 ms per check. Free for individual developers, closed-source engine; public benchmark kit available |
 
 
 <a id="data"></a>
