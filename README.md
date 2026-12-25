@@ -101,6 +101,7 @@ LLM security and red-teaming tools test prompts, model behavior, application con
 | [Garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanner |
 | [Promptfoo Scanner](https://github.com/promptfoo/promptfoo) | An open-source LLM red teaming tool |
 | [API Relay Audit](https://github.com/toby-bridges/api-relay-audit) | Local CLI probing third-party LLM relays for prompt-injection signals, package-command changes, error leakage, and SSE anomalies. |
+| [SovereignGateBench](https://github.com/Chargezen/sovereign-gate-bench) | Apache-2.0 25-probe NVIDIA Garak enterprise plugin, 1,100-case MCP action-gate and cross-tenant RBAC benchmark, and TLA+-specified evaluation harness for local and VPC-hosted LLM agents. |
 
 ### AI Agent Security
 
