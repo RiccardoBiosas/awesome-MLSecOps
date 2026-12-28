@@ -338,6 +338,8 @@ Data Poisoning Attacks](https://arxiv.org/pdf/2006.12557.pdf)
 - 📐 [AgentMisalignment: Measuring the Propensity for Misaligned Behaviour in LLM-Based Agents](https://arxiv.org/abs/2506.04018)
 - 🗂️ [Taxonomy of Failure Modes in Agentic AI Systems](https://www.microsoft.com/en-us/security/blog/2025/04/24/new-whitepaper-outlines-the-taxonomy-of-failure-modes-in-ai-agents)
 
+- 📋 [Hackerbane's public AI security audits (NVIDIA garak, Baseten Truss, vLLM, Mistral, Shipfox)](https://github.com/hackerbane-audits/public-reports) ([web archive](https://hackerbane.com/reports))
+
 ## MLOps Infrastructure Vulnerabilities
 
 MLOps infrastructure introduces security risks across notebooks, training pipelines, model registries, artifact formats, cloud services, Kubernetes workloads, and inference endpoints. These resources document vulnerabilities, exploits, and defensive controls affecting the operational ML lifecycle.
