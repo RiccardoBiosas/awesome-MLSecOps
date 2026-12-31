@@ -412,6 +412,7 @@ MLSecOps communities and security frameworks connect practitioners with threat k
 - [LLM Threat Coverage Matrix](https://llmthreat.com/coverage-matrix) - Dataset scoring LLM-security vendors against the OWASP LLM Top 10 and MITRE ATLAS.
 - [OWASP SLACK](https://owasp.org/slack/invite)
 - [Awesome LLM Security](https://github.com/corca-ai/awesome-llm-security)
+- [Awesome MCP Security](https://github.com/Puliczek/awesome-mcp-security) - Curated list of papers, incident write-ups, tools and vulnerable labs for Model Context Protocol security.
 - [Hackstery](https://hackstery.com/)
 - [PWNAI](https://t.me/pwnai)
 - [AiSec_X_Feed](https://t.me/aisecnews)
