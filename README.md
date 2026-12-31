@@ -101,6 +101,7 @@ LLM security and red-teaming tools test prompts, model behavior, application con
 | [Garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanner |
 | [Promptfoo Scanner](https://github.com/promptfoo/promptfoo) | An open-source LLM red teaming tool |
 | [API Relay Audit](https://github.com/toby-bridges/api-relay-audit) | Local CLI probing third-party LLM relays for prompt-injection signals, package-command changes, error leakage, and SSE anomalies. |
+| [Statistical Prompt Injection Firewall](https://github.com/samliumay/statistical-prompt-injection-firewall) | From-scratch Tier-1 prompt injection detector implemented in base MATLAB and pure NumPy (regularized Fisher LDA, MNB with Platt calibration and Chow reject option, Parzen KDE, cosine k-NN, and LLR-HMM) with reproducible out-of-distribution and over-triggering benchmarks plus a local Gradio demo. |
 
 ### AI Agent Security
 
