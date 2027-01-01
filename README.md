@@ -116,6 +116,7 @@ AI agent security tools assess memory, tools, permissions, workflows, and runtim
 | [Humanbound](https://github.com/humanbound/humanbound) | Open-source CLI that sends LLM-generated adversarial attacks to an agent's HTTP endpoint and scores results against OWASP LLM Top 10, OWASP Agentic Top 10, NIST, and EU AI Act mappings |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Apache-2.0 CLI that records an agent's model-provider exchange at the wire level for post-incident analysis, then replays the recorded run offline so a captured prompt injection becomes a repeatable test case against a candidate guardrail |
 | [AgentLeak](https://github.com/yagobski/agentleak) | MIT-licensed Python SDK, CLI and MCP server that audits an LLM agent's execution trace for personal-data and secret leakage across 8 channels, including tool calls, shared memory, inter-agent messages and logs, and scores it with a deterministic Risk Index computed locally. |
+| [mcp-prompt-firewall](https://github.com/Liebreich-Software/mcp-prompt-firewall) | MIT-licensed, zero-dependency Node 22 ESM library and CLI that inspects MCP tool arguments, tool responses, and JSON-RPC messages for prompt injection, shell injection, private/metadata SSRF, and secret-exfiltration patterns with redacted findings. |
 
 ### Rogue Agents and Autonomous Agent Security
 
