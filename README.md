@@ -213,6 +213,8 @@ The following tools and research prototypes address additional MLSecOps testing,
 <a id="commercial-tools"></a>
 ## Commercial MLSecOps and AI Security Tools
 
+- [Audital](https://audital.ai/docs?src=gh_riccardobiosas_awesome_mlsecops#agents) — Deterministic pre-action gating, post-action HTTPS readback, and offline-verifiable Ed25519 receipts for AI agent tool calls.
+
 Commercial MLSecOps and AI security tools support model protection, application testing, monitoring, governance, and incident response. Evaluate technical documentation, deployment options, integrations, and independent evidence before adoption.
 
 | Tool | Description |
